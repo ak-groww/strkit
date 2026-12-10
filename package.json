@@ -1,0 +1,39 @@
+{
+  "name": "@test_akash/strkit",
+  "version": "1.0.0",
+  "description": "A tiny, zero-dependency string utility toolkit: case conversion, slugify, truncate, and more.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": {
+      "import": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "string",
+    "strings",
+    "utils",
+    "utility",
+    "slugify",
+    "camelcase",
+    "kebab",
+    "snake",
+    "case",
+    "truncate",
+    "text"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "agnivigil",
+  "license": "MIT"
+}
